@@ -1,0 +1,22 @@
+{
+  "device": {
+    "id": ""
+  },
+  "sync": {
+    "auto_sync": true,
+    "interval": 500,
+    "default_adapter": "wifi"
+  },
+  "wifi": {
+    "host": "0.0.0.0",
+    "port": 3001,
+    "peer_url": ""
+  },
+  "storage": {
+    "db_path": "clink.db",
+    "max_history": 100
+  },
+  "ui": {
+    "opacity": 0.95
+  }
+}
